@@ -1,4 +1,4 @@
-                                                    ** Latihan github #1 **
+** Latihan github #1 **
 
 Actions and Workflows
 There are two components to using GitHub Actions that we'll cover:
